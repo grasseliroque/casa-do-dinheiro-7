@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CASA DO DINHEIRO</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  background:#000;
+  color:#00ffea;
+  font-family:Courier New, monospace;
+  min-height:100vh;
+}
+
+h1{
+  text-align:center;
+  margin:30px 0;
+  text-shadow:0 0 15px #00ffea;
+}
+
+#wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:70vh;
+}
+
+.card{
+  background:rgba(0,0,0,.8);
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 0 20px #00ffea;
+  width:90%;
+  max-width:420px;
+  text-align:center;
+}
+
+input{
+  width:90%;
+  padding:14px;
+  margin:8px 0;
+  border-radius:12px;
+  border:1px solid #00ffea;
+  background:#000;
+  color:#00ffea;
+}
+
+button{
+  padding:12px 25px;
+  border-radius:12px;
+  border:none;
+  background:#00ffea;
+  cursor:pointer;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💰 CASA DO DINHEIRO 💰</h1>
+
+<div id="wrapper">
+  <div id="login" class="card">
+    <h2>Login</h2>
+    <input id="email" placeholder="Email">
+    <input id="senha" type="password" placeholder="Senha">
+    <br>
+    <button onclick="entrar()">Entrar</button>
+  </div>
+</div>
+
+<script>
+function entrar(){
+  const email=document.getElementById("email").value;
+  if(!email) return alert("Digite o email");
+  alert("Bem-vindo, "+email+" 🎉");
+}
+</script>
+
+</body>
+</html>
